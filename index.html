@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Transform your potential with personalized counseling and mentorship. Expert guidance for career, academic, and personal growth. Book your session today.">
+    <meta name="keywords" content="counseling, mentorship, career guidance, personal development, academic support, professional coaching">
+    <meta name="author" content="MentorPath">
+    <title>Counseling & Mentorship Program | Transform Your Potential | MentorPath</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #18181b;
+            --glass: rgba(36, 37, 42, 0.7);
+            --card: rgba(36, 37, 42, 0.85);
+            --border: rgba(255,255,255,0.08);
+            --accent: #00eaff;
+            --accent2: #a259ff;
+            --accent3: #00ffb2;
+            --white: #fff;
+            --shadow: 0 8px 32px 0 rgba(0,0,0,0.37);
+            --blur: blur(16px);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: var(--bg-dark);
+            color: var(--white);
+            font-family: 'Inter', 'Poppins', Arial, sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background: var(--glass);
+            backdrop-filter: var(--blur);
+            color: var(--white);
+            padding: 1.2rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+            border-bottom: 1px solid var(--border);
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent2);
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px var(--accent2);
+            text-decoration: none;
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: background 0.3s, color 0.3s;
+        }
+        .nav-links a:hover {
+            background: var(--accent2);
+            color: var(--bg-dark);
+            box-shadow: 0 0 10px var(--accent2);
+        }
+        .hero {
+            background: linear-gradient(135deg, var(--accent), var(--accent2) 100%);
+            color: var(--white);
+            padding: 6rem 0;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        .hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            background: linear-gradient(90deg, var(--accent), var(--accent2), var(--accent3));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero p {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 400;
+            margin-bottom: 2.5rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0.95;
+            line-height: 1.6;
+            color: var(--white);
+        }
+        .cta-primary, .cta-secondary {
+            display: inline-block;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            margin: 0.5rem;
+            cursor: pointer;
+        }
+        .cta-primary {
+            background: linear-gradient(90deg, var(--accent), var(--accent2));
+            color: var(--bg-dark);
+            padding: 1rem 2.5rem;
+            border: none;
+            box-shadow: 0 4px 20px var(--accent2);
+        }
+        .cta-primary:hover {
+            background: var(--accent2);
+            color: var(--bg-dark);
+            transform: translateY(-2px) scale(1.05);
+            box-shadow: 0 6px 25px var(--accent2);
+        }
+        .cta-secondary {
+            background: transparent;
+            color: var(--white);
+            padding: 1rem 2.5rem;
+            border: 2px solid var(--white);
+        }
+        .cta-secondary:hover {
+            background: var(--white);
+            color: var(--accent2);
+            transform: translateY(-2px) scale(1.05);
+        }
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(90deg, var(--accent), var(--accent2));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .section-subtitle {
+            font-family: 'Inter', sans-serif;
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: var(--accent);
+            margin-bottom: 4rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+        .benefits, .programs, .testimonials, .faq, .cta-section {
+            padding: 6rem 0;
+            background: var(--glass);
+            backdrop-filter: var(--blur);
+        }
+        .benefits-grid, .programs-grid, .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+        .benefit-card, .program-card, .testimonial-card {
+            background: var(--card);
+            padding: 2.5rem;
+            border-radius: 24px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+        }
+        .benefit-card:hover, .program-card:hover, .testimonial-card:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 15px 40px var(--accent2);
+            border-color: var(--accent2);
+        }
+        .benefit-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--accent), var(--accent2));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+            color: var(--white);
+            box-shadow: 0 0 20px var(--accent);
+        }
+        .benefit-card h3, .program-card h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--accent2);
+        }
+        .benefit-card p, .program-card p, .testimonial-quote {
+            font-family: 'Inter', sans-serif;
+            color: #bdbdbd;
+            line-height: 1.6;
+            font-weight: 400;
+        }
+        .program-features {
+            list-style: none;
+            margin-bottom: 2rem;
+            padding: 0;
+        }
+        .program-features li {
+            font-family: 'Inter', sans-serif;
+            padding: 0.5rem 0;
+            color: var(--accent);
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        .program-features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent2);
+            font-weight: bold;
+        }
+        .testimonial-quote {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            line-height: 1.6;
+        }
+        .testimonial-author {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            color: var(--accent2);
+        }
+        .testimonial-role {
+            font-family: 'Inter', sans-serif;
+            color: var(--accent3);
+            font-size: 0.9rem;
+        }
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            margin-bottom: 1.5rem;
+            border: 2px solid var(--border);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: border-color 0.3s;
+            background: var(--card);
+            box-shadow: var(--shadow);
+        }
+        .faq-item:hover {
+            border-color: var(--accent2);
+        }
+        .faq-question {
+            background: var(--glass);
+            padding: 1.5rem;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            color: var(--accent2);
+            transition: all 0.3s;
+        }
+        .faq-question:hover {
+            background: var(--accent2);
+            color: var(--bg-dark);
+        }
+        .faq-answer {
+            padding: 1.5rem;
+            font-family: 'Inter', sans-serif;
+            color: #bdbdbd;
+            display: none;
+            line-height: 1.6;
+        }
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+        .cta-section {
+            background: linear-gradient(135deg, var(--accent), var(--accent2) 100%);
+            color: var(--white);
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        .cta-section h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(90deg, var(--accent), var(--accent2));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .cta-section p {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+            line-height: 1.6;
+            color: var(--white);
+        }
+        footer {
+            background: var(--glass);
+            backdrop-filter: var(--blur);
+            color: var(--white);
+            padding: 3rem 0 1rem;
+            box-shadow: var(--shadow);
+            border-top: 1px solid var(--border);
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--accent2);
+        }
+        .footer-section p, .footer-section a {
+            font-family: 'Inter', sans-serif;
+            color: #bdbdbd;
+            text-decoration: none;
+            line-height: 1.6;
+            transition: color 0.3s;
+        }
+        .footer-section a:hover {
+            color: var(--accent);
+            text-shadow: 0 0 10px var(--accent);
+        }
+        .footer-bottom {
+            border-top: 1px solid var(--border);
+            padding-top: 1rem;
+            text-align: center;
+            font-family: 'Inter', sans-serif;
+            color: #bdbdbd;
+        }
+        @media (max-width: 900px) {
+            .nav-links { flex-direction: column; gap: 1rem; }
+            .container { padding: 0 10px; }
+            .benefits-grid, .programs-grid, .testimonials-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2rem; }
+            .section-title { font-size: 1.5rem; }
+            .cta-primary, .cta-secondary { padding: 0.8rem 1.5rem; font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">MentorPath</a>
+            <ul class="nav-links">
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Hero Section -->
+   <section class="hero">
+    <div class="container" style="background: var(--glass); backdrop-filter: var(--blur); border-radius: 32px; box-shadow: var(--shadow); padding: 4rem 2rem;">
+        <h1>Transform Your Potential with Expert Guidance</h1>
+        <p>Unlock your full potential through personalized counseling and mentorship. Get expert guidance for career growth, academic success, and personal development from industry professionals.</p>
+        <a href="#book-session" class="cta-primary">Book Your Session Now</a>
+        <a href="#programs" class="cta-secondary">Explore Programs</a>
+    </div>
+</section>
+    <!-- Benefits Section -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <h2 class="section-title">Why Choose Our Counseling & Mentorship?</h2>
+            <p class="section-subtitle">Discover how our personalized approach can accelerate your growth and help you achieve your goals faster than ever before.</p>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Personalized Guidance</h3>
+                    <p>Every session is tailored to your unique goals, challenges, and aspirations. Get advice that's specifically designed for your situation and career path.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">👥</div>
+                    <h3>Expert Mentors</h3>
+                    <p>Learn from industry professionals and experienced counselors who have successfully navigated the challenges you're facing right now.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📈</div>
+                    <h3>Proven Results</h3>
+                    <p>Our structured approach has helped thousands of individuals achieve their academic, career, and personal development goals successfully.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔄</div>
+                    <h3>Ongoing Support</h3>
+                    <p>Continue your growth journey with regular check-ins, progress tracking, and continuous guidance to ensure long-term success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Programs Section -->
+    <section class="programs" id="programs">
+        <div class="container">
+            <h2 class="section-title">Our Counseling & Mentorship Programs</h2>
+            <p class="section-subtitle">Choose the program that best fits your needs and start your transformation journey today.</p>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <h3>Career Counseling</h3>
+                    <p>Navigate your career path with confidence. Get expert guidance on career transitions, job searching, interview preparation, and professional growth strategies.</p>
+                    <ul class="program-features">
+                        <li>Career assessment and planning</li>
+                        <li>Resume and LinkedIn optimization</li>
+                        <li>Interview preparation and practice</li>
+                        <li>Salary negotiation strategies</li>
+                        <li>Professional networking guidance</li>
+                    </ul>
+                    <a href="#book-session" class="cta-primary">Book Career Session</a>
+                </div>
+                <div class="program-card">
+                    <h3>Academic Mentorship</h3>
+                    <p>Excel in your studies with personalized academic support. From study strategies to research guidance, we help you achieve academic excellence.</p>
+                    <ul class="program-features">
+                        <li>Study skills and time management</li>
+                        <li>Research methodology guidance</li>
+                        <li>Academic writing support</li>
+                        <li>Exam preparation strategies</li>
+                        <li>Graduate school application help</li>
+                    </ul>
+                    <a href="#book-session" class="cta-primary">Book Academic Session</a>
+                </div>
+                <div class="program-card">
+                    <h3>Personal Development</h3>
+                    <p>Unlock your personal potential and build confidence. Develop essential life skills, emotional intelligence, and leadership capabilities.</p>
+                    <ul class="program-features">
+                        <li>Goal setting and achievement</li>
+                        <li>Confidence building exercises</li>
+                        <li>Communication skills development</li>
+                        <li>Leadership training</li>
+                        <li>Work-life balance strategies</li>
+                    </ul>
+                    <a href="#book-session" class="cta-primary">Book Personal Session</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Success Stories from Our Mentees</h2>
+            <p class="section-subtitle">See how our counseling and mentorship programs have transformed lives and careers.</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"The career counseling sessions helped me land my dream job at a Fortune 500 company. The personalized guidance and interview preparation were game-changers for my career."</p>
+                    <div class="testimonial-author">Sarah Johnson</div>
+                    <div class="testimonial-role">Software Engineer at Google</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"Thanks to the academic mentorship program, I improved my GPA from 2.8 to 3.7 and got accepted into my top choice graduate school. The study strategies really work!"</p>
+                    <div class="testimonial-author">Michael Chen</div>
+                    <div class="testimonial-role">Graduate Student at MIT</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"The personal development sessions transformed my confidence and leadership skills. I was promoted to team lead within 6 months of completing the program."</p>
+                    <div class="testimonial-author">Emily Rodriguez</div>
+                    <div class="testimonial-role">Team Lead at Microsoft</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">How long are the counseling sessions?</div>
+                    <div class="faq-answer">Each counseling session is typically 60 minutes long, providing ample time for in-depth discussion and personalized guidance. We also offer 90-minute intensive sessions for complex topics.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">Can I choose my mentor or counselor?</div>
+                    <div class="faq-answer">Yes! We provide profiles of our mentors and counselors, and you can choose based on their expertise, experience, and your specific needs. We'll help match you with the best fit.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">Are sessions available online or in-person?</div>
+                    <div class="faq-answer">We offer both online and in-person sessions to accommodate your preferences and schedule. Online sessions are conducted via secure video conferencing platforms.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">What if I need to reschedule a session?</div>
+                    <div class="faq-answer">You can reschedule sessions up to 24 hours in advance without any penalty. We understand that schedules can change and we're flexible to accommodate your needs.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">Do you offer group sessions or workshops?</div>
+                    <div class="faq-answer">Yes, we regularly conduct group workshops and seminars on popular topics like interview skills, leadership development, and study strategies. These are great for networking and shared learning.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- CTA Section -->
+    <section class="cta-section" id="book-session">
+        <div class="container">
+            <h2>Ready to Transform Your Future?</h2>
+            <p>Don't wait any longer. Take the first step towards achieving your goals with expert guidance and personalized support.</p>
+            <a href="#" class="cta-primary" onclick="bookSession()">Book Your First Session Now</a>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MentorPath</h3>
+                    <p>Transforming lives through expert counseling and mentorship. Your success is our mission.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Email: info@mentorpath.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Address: 123 Success Street, Growth City, GC 12345</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="#benefits">Benefits</a></p>
+                    <p><a href="#programs">Programs</a></p>
+                    <p><a href="#testimonials">Testimonials</a></p>
+                    <p><a href="#faq">FAQ</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <p><a href="#">LinkedIn</a></p>
+                    <p><a href="#">Twitter</a></p>
+                    <p><a href="#">Facebook</a></p>
+                    <p><a href="#">Instagram</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MentorPath. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        function toggleFAQ(element) {
+            const faqItem = element.parentNode;
+            const isActive = faqItem.classList.contains('active');
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            if (!isActive) {
+                faqItem.classList.add('active');
+            }
+        }
+        function bookSession() {
+            alert('Booking system integration would go here. In a real implementation, this would connect to a calendar system or booking platform.');
+        }
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(36, 37, 42, 0.95)';
+                header.style.backdropFilter = 'blur(10px)';
+            } else {
+                header.style.background = 'var(--glass)';
+                header.style.backdropFilter = 'blur(16px)';
+            }
+        });
+
+        </script>
+
+    </body>
+
+</html>
